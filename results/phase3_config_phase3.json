@@ -1,0 +1,60 @@
+{
+  "status": "EXPLORATORY -- supplements, does not replace, Phase 2 locked results",
+  "n_headline": 50000,
+  "corpus": "wikipedia",
+  "d": 384,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "k_list": [
+    1,
+    5,
+    10
+  ],
+  "t1_ranks": [
+    10,
+    50,
+    150
+  ],
+  "t1_ratios": [
+    1,
+    2
+  ],
+  "t1_noise": 1.0,
+  "t1_phase2_fixed_r": 128,
+  "t2_r_values": [
+    32,
+    64
+  ],
+  "t2_n_values": [
+    2000,
+    10000,
+    50000
+  ],
+  "t2_l_multipliers": [
+    1.25,
+    1.5,
+    2.0,
+    4.0,
+    8.0
+  ],
+  "t2_n_queries": 1000,
+  "t2_n_pairs": 100000,
+  "t3_r_grid": [
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "t3_datasets": [
+    "real",
+    "gaussian"
+  ],
+  "t3_top_k_reference": 64,
+  "t3_representative_r": 64,
+  "n_workers_requested": 4,
+  "threads_per_worker": 2
+}

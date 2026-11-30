@@ -1,0 +1,89 @@
+{
+  "config": {
+    "status": "EXPLORATORY -- supplements, does not replace, Phase 2 locked results",
+    "n_headline": 50000,
+    "corpus": "wikipedia",
+    "d": 384,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "k_list": [
+      1,
+      5,
+      10
+    ],
+    "t1_ranks": [
+      10,
+      50,
+      150
+    ],
+    "t1_ratios": [
+      1,
+      2
+    ],
+    "t1_noise": 1.0,
+    "t1_phase2_fixed_r": 128,
+    "t2_r_values": [
+      32,
+      64
+    ],
+    "t2_n_values": [
+      2000,
+      10000,
+      50000
+    ],
+    "t2_l_multipliers": [
+      1.25,
+      1.5,
+      2.0,
+      4.0,
+      8.0
+    ],
+    "t2_n_queries": 1000,
+    "t2_n_pairs": 100000,
+    "t3_r_grid": [
+      16,
+      32,
+      64,
+      128,
+      256
+    ],
+    "t3_datasets": [
+      "real",
+      "gaussian"
+    ],
+    "t3_top_k_reference": 64,
+    "t3_representative_r": 64,
+    "n_workers_requested": 4,
+    "threads_per_worker": 2
+  },
+  "memory_guard": {
+    "total_gb": 15.700065612792969,
+    "available_gb": 5.116847991943359,
+    "usable_gb": 4.116847991943359,
+    "requested_workers": 4,
+    "chosen_workers": 4,
+    "reduced": false,
+    "per_worker_budget_gb": 0.6,
+    "reserve_gb": 1.0
+  },
+  "n_planned": 216,
+  "n_executed": 216,
+  "n_ok": 216,
+  "n_failed": 0,
+  "n_degenerate": 0,
+  "excluded": [],
+  "by_group": {
+    "t1_ratio1": 36,
+    "t1_ratio2": 36,
+    "t2_narrowL": 90,
+    "t2_baseline": 54
+  },
+  "pool_stats": {
+    "attempts": 1,
+    "remaining_after_retries": 0
+  },
+  "elapsed_s": 596.5055506000062
+}

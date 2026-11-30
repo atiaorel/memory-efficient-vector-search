@@ -1,0 +1,18 @@
+# Python 3.10.0 (reference environment: Windows 11 x86-64, CPU only)
+# Pinned to the versions the reported results were produced with.
+
+# --- imported directly by the code ---
+numpy==2.2.4
+scipy==1.15.3
+scikit-learn==1.7.2
+matplotlib==3.10.1
+psutil==7.0.0
+threadpoolctl==3.6.0
+
+# --- needed only to build the corpus and embedding caches on the first run ---
+sentence-transformers==6.0.0
+datasets==5.0.1
+
+# --- pulled in by sentence-transformers; pinned because the embeddings depend on them ---
+torch==2.13.0
+transformers==5.15.1
